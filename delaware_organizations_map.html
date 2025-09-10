@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_880e22f90eb49c5ca33478858d026a5e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_880e22f90eb49c5ca33478858d026a5e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_880e22f90eb49c5ca33478858d026a5e = L.map(
+                "map_880e22f90eb49c5ca33478858d026a5e",
+                {
+                    center: [39.0, -75.5],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 9,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_e4a51912100f9236555b6127062db00b = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_e4a51912100f9236555b6127062db00b.addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+            var circle_marker_0bcc6b626f2fa4f617140b7a3cf82e32 = L.circleMarker(
+                [39.55997792, -75.67639495],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_0e4f1be7ef463deb12ea6010d866d695 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_4a9325baf130561a40aec61d70a741d2 = $(`<div id="html_4a9325baf130561a40aec61d70a741d2" style="width: 100.0%; height: 100.0%;">     <strong>Peace By Piece Inc. The Refuge</strong><br>     Housing assistance for homeless men and men returning from incarceration<br>     <em>4185 Kirkwood St Georges Road, Bear, DE 19701</em><br>     <a href="" target="_blank"></a>     </div>`)[0];
+                popup_0e4f1be7ef463deb12ea6010d866d695.setContent(html_4a9325baf130561a40aec61d70a741d2);
+            
+        
+
+        circle_marker_0bcc6b626f2fa4f617140b7a3cf82e32.bindPopup(popup_0e4f1be7ef463deb12ea6010d866d695)
+        ;
+
+        
+    
+    
+            var circle_marker_f93869673948da89242dd57793265507 = L.circleMarker(
+                [39.68506562, -75.61600023],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_4c2df3c9624f8dd2f6a71378c6e89e26 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_399d27fe19288d02e17705b61628c195 = $(`<div id="html_399d27fe19288d02e17705b61628c195" style="width: 100.0%; height: 100.0%;">     <strong>Easter Seals</strong><br>     Services to support people with disabilities and their families in accessing work, leisure and educational opportunities.<br>     <em>61 Corporate Circle, New Castle, DE 19720</em><br>     <a href="https://demd.easterseals.com/" target="_blank">https://demd.easterseals.com/</a>     </div>`)[0];
+                popup_4c2df3c9624f8dd2f6a71378c6e89e26.setContent(html_399d27fe19288d02e17705b61628c195);
+            
+        
+
+        circle_marker_f93869673948da89242dd57793265507.bindPopup(popup_4c2df3c9624f8dd2f6a71378c6e89e26)
+        ;
+
+        
+    
+    
+            var circle_marker_8c207d8b8fc8d5b2465cbf1330e4a140 = L.circleMarker(
+                [39.74546092, -75.56195821],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_c46c8bbe15741b2e082431746fed23ef = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bd455479e3842651325085b990e2d8d5 = $(`<div id="html_bd455479e3842651325085b990e2d8d5" style="width: 100.0%; height: 100.0%;">     <strong>Latin American Community Center</strong><br>     Education, advocacy and partnerships to break social, economic and political barriers for the Latino community.<br>     <em>403 N. Van Buren St., Wilmington, DE 19805</em><br>     <a href="https://www.thelatincenter.org/" target="_blank">https://www.thelatincenter.org/</a>     </div>`)[0];
+                popup_c46c8bbe15741b2e082431746fed23ef.setContent(html_bd455479e3842651325085b990e2d8d5);
+            
+        
+
+        circle_marker_8c207d8b8fc8d5b2465cbf1330e4a140.bindPopup(popup_c46c8bbe15741b2e082431746fed23ef)
+        ;
+
+        
+    
+    
+            var circle_marker_c334e4beb9a5aec2cbc12545009ab3b8 = L.circleMarker(
+                [39.74655686, -75.52754823],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_6c5c34a51c23ff045038dd1693fc5748 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ba821fa939f4518c0ef7275d3432d1c8 = $(`<div id="html_ba821fa939f4518c0ef7275d3432d1c8" style="width: 100.0%; height: 100.0%;">     <strong>Kingswood Community Center</strong><br>     Educational, health, free fresh food and housing services for kids, families & seniors.<br>     <em>2300 Bowers St., Wilmington, DE 19802</em><br>     <a href="https://kgwcc.org/" target="_blank">https://kgwcc.org/</a>     </div>`)[0];
+                popup_6c5c34a51c23ff045038dd1693fc5748.setContent(html_ba821fa939f4518c0ef7275d3432d1c8);
+            
+        
+
+        circle_marker_c334e4beb9a5aec2cbc12545009ab3b8.bindPopup(popup_6c5c34a51c23ff045038dd1693fc5748)
+        ;
+
+        
+    
+    
+            var circle_marker_a1bca413f2fde603805c10f0f6b848f4 = L.circleMarker(
+                [39.75178519, -75.56973665],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_9aa9574a2392a4871568987e17e6bdea = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8cd1e8c6861350ad44e0e5271363deb1 = $(`<div id="html_8cd1e8c6861350ad44e0e5271363deb1" style="width: 100.0%; height: 100.0%;">     <strong>West End Neighborhood House</strong><br>     Youth services, adult literacy, re-entry rental assistance, job training, a food closet and support for new entrepreneurs<br>     <em>710 N. Lincoln St., Wilmington, DE 19805</em><br>     <a href="https://westendnh.org/" target="_blank">https://westendnh.org/</a>     </div>`)[0];
+                popup_9aa9574a2392a4871568987e17e6bdea.setContent(html_8cd1e8c6861350ad44e0e5271363deb1);
+            
+        
+
+        circle_marker_a1bca413f2fde603805c10f0f6b848f4.bindPopup(popup_9aa9574a2392a4871568987e17e6bdea)
+        ;
+
+        
+    
+    
+            var circle_marker_b2443e2c55c7000ba19813ce95d0dc0d = L.circleMarker(
+                [39.74324166, -75.5515969],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_0eceb0201e5ba1e91c8f35bfaef1e1eb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8ca04915a485a1212217e4f97611176d = $(`<div id="html_8ca04915a485a1212217e4f97611176d" style="width: 100.0%; height: 100.0%;">     <strong>Code Differently</strong><br>     Entry-level tech training for career changers, plus youth coding programs to build in-demand technology skills.<br>     <em>625 N. Orange St. Floor 2, Wilmington, DE 19801</em><br>     <a href="https://codedifferently.com/" target="_blank">https://codedifferently.com/</a>     </div>`)[0];
+                popup_0eceb0201e5ba1e91c8f35bfaef1e1eb.setContent(html_8ca04915a485a1212217e4f97611176d);
+            
+        
+
+        circle_marker_b2443e2c55c7000ba19813ce95d0dc0d.bindPopup(popup_0eceb0201e5ba1e91c8f35bfaef1e1eb)
+        ;
+
+        
+    
+    
+            var circle_marker_064f165e387130dbe5897c29ba2bdfcc = L.circleMarker(
+                [39.67001493, -75.55512493],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_ffa1a37e59c30a8dc02dbf56bbca06f5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_64bddc94a1248bc0ea7541091461da45 = $(`<div id="html_64bddc94a1248bc0ea7541091461da45" style="width: 100.0%; height: 100.0%;">     <strong>Delaware Skills Center</strong><br>     Vocational training in the electrical trades, carpentry, nursing and computer network support<br>     <em>500 Ships Landing Way, New Castle, DE 19720</em><br>     <a href="https://www.deskillscenter.org/" target="_blank">https://www.deskillscenter.org/</a>     </div>`)[0];
+                popup_ffa1a37e59c30a8dc02dbf56bbca06f5.setContent(html_64bddc94a1248bc0ea7541091461da45);
+            
+        
+
+        circle_marker_064f165e387130dbe5897c29ba2bdfcc.bindPopup(popup_ffa1a37e59c30a8dc02dbf56bbca06f5)
+        ;
+
+        
+    
+    
+            var circle_marker_462c90acfbcb81c584f9bae1c6fccd87 = L.circleMarker(
+                [38.90787809, -75.43271396],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_09c315cb7c983d7269a7ffeb32c370bb = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2fe62f1273d5882bcc0b1765196cee03 = $(`<div id="html_2fe62f1273d5882bcc0b1765196cee03" style="width: 100.0%; height: 100.0%;">     <strong>Delaware Assistive Technology Initiative</strong><br>     Helps people with disabilities or special needs discover tools that support communication, learning, personal care, employment and leisure activities.<br>     <em>461 Wyoming Road, Newark, DE 19716</em><br>     <a href="https://www.cds.udel.edu/at/dati/" target="_blank">https://www.cds.udel.edu/at/dati/</a>     </div>`)[0];
+                popup_09c315cb7c983d7269a7ffeb32c370bb.setContent(html_2fe62f1273d5882bcc0b1765196cee03);
+            
+        
+
+        circle_marker_462c90acfbcb81c584f9bae1c6fccd87.bindPopup(popup_09c315cb7c983d7269a7ffeb32c370bb)
+        ;
+
+        
+    
+    
+            var circle_marker_13ccc74b3771dd625ffd17cb02f397ed = L.circleMarker(
+                [39.71535284, -75.60296796],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_a6c09b78cb866303057463743eebb5bf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_49789666fdc65505754a0d5f7bfb2a38 = $(`<div id="html_49789666fdc65505754a0d5f7bfb2a38" style="width: 100.0%; height: 100.0%;">     <strong>Parent Information Center of Delaware, Inc.</strong><br>     Support for parents of children with disabilities (ages 0–26) to access education and related services.<br>     <em>404 Larch Circle, Wilmington, DE 19804</em><br>     <a href="https://picofdel.org/" target="_blank">https://picofdel.org/</a>     </div>`)[0];
+                popup_a6c09b78cb866303057463743eebb5bf.setContent(html_49789666fdc65505754a0d5f7bfb2a38);
+            
+        
+
+        circle_marker_13ccc74b3771dd625ffd17cb02f397ed.bindPopup(popup_a6c09b78cb866303057463743eebb5bf)
+        ;
+
+        
+    
+    
+            var circle_marker_5bf1facff7c45d5099e1db4baff7fe30 = L.circleMarker(
+                [39.7459752, -75.54914327],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_589da33ccb2ee3d67bbf50470aab5928 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_751645b316b4feea66a7e4352e2c0574 = $(`<div id="html_751645b316b4feea66a7e4352e2c0574" style="width: 100.0%; height: 100.0%;">     <strong>Community Legal Aid Society, Inc.</strong><br>     Free information, advocacy & legal aid to Delaware residents with disabilities and low-income individuals.<br>     <em>100 W. 10th St., Suite 801, Wilmington, DE 19801</em><br>     <a href="https://www.declasi.org/" target="_blank">https://www.declasi.org/</a>     </div>`)[0];
+                popup_589da33ccb2ee3d67bbf50470aab5928.setContent(html_751645b316b4feea66a7e4352e2c0574);
+            
+        
+
+        circle_marker_5bf1facff7c45d5099e1db4baff7fe30.bindPopup(popup_589da33ccb2ee3d67bbf50470aab5928)
+        ;
+
+        
+    
+    
+            var circle_marker_a99454ae66ced7a2c79ba0c588e829a9 = L.circleMarker(
+                [39.74590906, -75.54882387],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_ae1c103e17a84b04e325333a5c02b694 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6680054fc1150b27fe43305f7a75040e = $(`<div id="html_6680054fc1150b27fe43305f7a75040e" style="width: 100.0%; height: 100.0%;">     <strong>Legal Services Corporation of Delaware, Inc.</strong><br>     Free legal help statewide to low-income Delawareans for housing, credit, foreclosure, and more.<br>     <em>100 W. 10th St., Suite 203, Wilmington, DE 19801</em><br>     <a href="https://www.lscd.com/" target="_blank">https://www.lscd.com/</a>     </div>`)[0];
+                popup_ae1c103e17a84b04e325333a5c02b694.setContent(html_6680054fc1150b27fe43305f7a75040e);
+            
+        
+
+        circle_marker_a99454ae66ced7a2c79ba0c588e829a9.bindPopup(popup_ae1c103e17a84b04e325333a5c02b694)
+        ;
+
+        
+    
+    
+            var circle_marker_306b86d1331e8f1139d110a1ba2e3d73 = L.circleMarker(
+                [39.74537021, -75.54748373],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_1d5c6ab4c0493c1edfb6db4952fda933 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_367a52b8bfffb3d31743558e3d8e951f = $(`<div id="html_367a52b8bfffb3d31743558e3d8e951f" style="width: 100.0%; height: 100.0%;">     <strong>Foundation Project</strong><br>     Free furniture and household items to eligible first-time renters or homebuyers, seniors and housing assistance recipients.<br>     <em>10 E. 10th St., Second floor, Wilmington, DE 19801</em><br>     <a href="https://linktr.ee/councilmanhackett" target="_blank">https://linktr.ee/councilmanhackett</a>     </div>`)[0];
+                popup_1d5c6ab4c0493c1edfb6db4952fda933.setContent(html_367a52b8bfffb3d31743558e3d8e951f);
+            
+        
+
+        circle_marker_306b86d1331e8f1139d110a1ba2e3d73.bindPopup(popup_1d5c6ab4c0493c1edfb6db4952fda933)
+        ;
+
+        
+    
+    
+            var circle_marker_a96dc1a71828bde06f5eaa3da48e4fc8 = L.circleMarker(
+                [39.75204368, -75.52721393],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_8f89cd5d4afcab1a5d318eb15501801a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_33523eadbe1427acde961302ea51bfab = $(`<div id="html_33523eadbe1427acde961302ea51bfab" style="width: 100.0%; height: 100.0%;">     <strong>Sojourners’ Place</strong><br>     Free shelter, counseling and training for homeless people<br>     <em>2901 Northeast Blvd, Wilmington, DE 19802</em><br>     <a href="https://www.sojournersplace.org/index.html" target="_blank">https://www.sojournersplace.org/index.html</a>     </div>`)[0];
+                popup_8f89cd5d4afcab1a5d318eb15501801a.setContent(html_33523eadbe1427acde961302ea51bfab);
+            
+        
+
+        circle_marker_a96dc1a71828bde06f5eaa3da48e4fc8.bindPopup(popup_8f89cd5d4afcab1a5d318eb15501801a)
+        ;
+
+        
+    
+    
+            var circle_marker_91750c48806f8c2505b31ae1dd85e9a7 = L.circleMarker(
+                [39.74879119, -75.54391137],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_095d412f2eb244f33db32cb08b4baad3 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5eec6aa690c021c11302ce6b61d51613 = $(`<div id="html_5eec6aa690c021c11302ce6b61d51613" style="width: 100.0%; height: 100.0%;">     <strong>St. Patrick’s Center</strong><br>     Showers, laundry vouchers, free meals and groceries for homeless; activities and transportation for seniors<br>     <em>107 E. 14th St., Wilmington, DE 19801</em><br>     <a href="https://stpatrickscenter.org/" target="_blank">https://stpatrickscenter.org/</a>     </div>`)[0];
+                popup_095d412f2eb244f33db32cb08b4baad3.setContent(html_5eec6aa690c021c11302ce6b61d51613);
+            
+        
+
+        circle_marker_91750c48806f8c2505b31ae1dd85e9a7.bindPopup(popup_095d412f2eb244f33db32cb08b4baad3)
+        ;
+
+        
+    
+    
+            var circle_marker_74cb8b2ec3da955ec7533db80339aa37 = L.circleMarker(
+                [39.74277377, -75.56212009],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_41944ccd057c7eff1ad303d13bb76565 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ce797e3cb8e88a38f45c7f0089187d61 = $(`<div id="html_ce797e3cb8e88a38f45c7f0089187d61" style="width: 100.0%; height: 100.0%;">     <strong>Emmanuel Dining Room West</strong><br>     Free meals with no questions asked<br>     <em>121 N. Jackson St., Wilmington, DE 19805</em><br>     <a href="https://www.ministryofcaring.org/" target="_blank">https://www.ministryofcaring.org/</a>     </div>`)[0];
+                popup_41944ccd057c7eff1ad303d13bb76565.setContent(html_ce797e3cb8e88a38f45c7f0089187d61);
+            
+        
+
+        circle_marker_74cb8b2ec3da955ec7533db80339aa37.bindPopup(popup_41944ccd057c7eff1ad303d13bb76565)
+        ;
+
+        
+    
+    
+            var circle_marker_1ca343d77c99aa56e4fec5775a62c6c4 = L.circleMarker(
+                [39.71267269, -75.55015525],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_e6b56ca844ddee487ef280c6c6856b2d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_695e4a58bfdb7fdec6b7c15a18d6a662 = $(`<div id="html_695e4a58bfdb7fdec6b7c15a18d6a662" style="width: 100.0%; height: 100.0%;">     <strong>Emmanuel Dining Room South</strong><br>     Free meals with no questions asked<br>     <em>500 Rogers Road, New Castle, DE 19720</em><br>     <a href="https://www.ministryofcaring.org/" target="_blank">https://www.ministryofcaring.org/</a>     </div>`)[0];
+                popup_e6b56ca844ddee487ef280c6c6856b2d.setContent(html_695e4a58bfdb7fdec6b7c15a18d6a662);
+            
+        
+
+        circle_marker_1ca343d77c99aa56e4fec5775a62c6c4.bindPopup(popup_e6b56ca844ddee487ef280c6c6856b2d)
+        ;
+
+        
+    
+    
+            var circle_marker_858280386c10ae9d2874a58a72bc8abd = L.circleMarker(
+                [39.72947293, -75.56299305],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_a608c8f615e922947274e8ea10cccaac = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_26984fd3bd5c1b64024b3dabffb060ad = $(`<div id="html_26984fd3bd5c1b64024b3dabffb060ad" style="width: 100.0%; height: 100.0%;">     <strong>Service Source</strong><br>     Vocational skills training and employment opportunities for adults, veterans and individuals with disabilities.<br>     <em>958 Justison St., Wilmington, DE 19801</em><br>     <a href="https://servicesource.org/service-search-filter/?_sft_region=delaware" target="_blank">https://servicesource.org/service-search-filter/?_sft_region=delaware</a>     </div>`)[0];
+                popup_a608c8f615e922947274e8ea10cccaac.setContent(html_26984fd3bd5c1b64024b3dabffb060ad);
+            
+        
+
+        circle_marker_858280386c10ae9d2874a58a72bc8abd.bindPopup(popup_a608c8f615e922947274e8ea10cccaac)
+        ;
+
+        
+    
+    
+            var circle_marker_0c6fa38b475c1c46212b80c5196d6a8f = L.circleMarker(
+                [39.75115407, -75.53979153],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_693162ac011e2d70bae37084e78e62e5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_82f7849a6651c6e67a23496ff6d053d2 = $(`<div id="html_82f7849a6651c6e67a23496ff6d053d2" style="width: 100.0%; height: 100.0%;">     <strong>The Wilmington Hope Commission</strong><br>     Free health screenings, GED classes, and job training for justice-involved program members<br>     <em>38 Vandever Avenue, Wilmington, DE 19802</em><br>     <a href="https://www.wilmhope.org/" target="_blank">https://www.wilmhope.org/</a>     </div>`)[0];
+                popup_693162ac011e2d70bae37084e78e62e5.setContent(html_82f7849a6651c6e67a23496ff6d053d2);
+            
+        
+
+        circle_marker_0c6fa38b475c1c46212b80c5196d6a8f.bindPopup(popup_693162ac011e2d70bae37084e78e62e5)
+        ;
+
+        
+    
+    
+            var circle_marker_75ce4fe6c74ecfcd28a7bcca86be4206 = L.circleMarker(
+                [39.75158732, -75.52345459],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_54c0724305c62baeb8aacf56efddd44a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_dd41e8e1f763ee932866d6e214e26ec5 = $(`<div id="html_dd41e8e1f763ee932866d6e214e26ec5" style="width: 100.0%; height: 100.0%;">     <strong>BioConnect DE</strong><br>     Free training and certification in bioscience manufacturing<br>     <em>3000 N Claymont St., Wilmington, DE 19802</em><br>     <a href="https://bioconnectde.org/" target="_blank">https://bioconnectde.org/</a>     </div>`)[0];
+                popup_54c0724305c62baeb8aacf56efddd44a.setContent(html_dd41e8e1f763ee932866d6e214e26ec5);
+            
+        
+
+        circle_marker_75ce4fe6c74ecfcd28a7bcca86be4206.bindPopup(popup_54c0724305c62baeb8aacf56efddd44a)
+        ;
+
+        
+    
+    
+            var circle_marker_d4eab55be09e82ade4960dc76175db4e = L.circleMarker(
+                [39.75537874, -75.53999087],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "cyan", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_880e22f90eb49c5ca33478858d026a5e);
+        
+    
+        var popup_a6f6116724e2565920d91d279971aab0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b68e6525048a8ec6f58203acc5750d0f = $(`<div id="html_b68e6525048a8ec6f58203acc5750d0f" style="width: 100.0%; height: 100.0%;">     <strong>Nehemiah Gateway CDC</strong><br>     Individual and small business tax preparation assistance<br>     <em>201 West 23rd St., Wilmington, DE 19802</em><br>     <a href="https://nehemiahgateway.org/" target="_blank">https://nehemiahgateway.org/</a>     </div>`)[0];
+                popup_a6f6116724e2565920d91d279971aab0.setContent(html_b68e6525048a8ec6f58203acc5750d0f);
+            
+        
+
+        circle_marker_d4eab55be09e82ade4960dc76175db4e.bindPopup(popup_a6f6116724e2565920d91d279971aab0)
+        ;
+
+        
+    
+</script>
+</html>
